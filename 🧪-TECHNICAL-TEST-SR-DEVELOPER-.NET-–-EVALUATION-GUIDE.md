@@ -376,14 +376,14 @@
 }
 </code></pre>
 <h3>✅ 4. Database Update with Migrations</h3>
-<h3>✅ 4. Restore dependencies</h3>
 <pre> For PropertyManager.API.Security, you must update the database with the migration already created in the project: <code>Update-Database</code></pre>
+<h3>✅ 5. Restore dependencies</h3>
 <pre><code>dotnet restore</code></pre>
-<h3>✅ 5. Configure the solution</h3>
+<h3>✅ 6. Configure the solution</h3>
 <pre><code>You must instruct the solution to run multiple projects simultaneously PropertyManager.API, PropertyManager.API.Gateway, PropertyManager.API.Security, PropertyManager.API.Trace</code></pre>
-<h3>✅ 6. Build the solution</h3>
+<h3>✅ 7. Build the solution</h3>
 <pre><code>dotnet build</code></pre>
-<h3>✅ 7. Run the application</h3>
+<h3>✅ 8. Run the application</h3>
 <p>The API will run on <code>https://localhost:7009/swagger/index.html</code> and <code>https://localhost:7167/swagger/index.html</code> and <code>http://localhost:5033/swagger/index.html</code> and <code>http://localhost:5033/swagger/index.html</code>.</p>
 
 <h3>🛠 Notes</h3>
