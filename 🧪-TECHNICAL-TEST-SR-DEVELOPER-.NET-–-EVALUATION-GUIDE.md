@@ -356,7 +356,7 @@
 
 <h3>✅ 2. Create the database</h3>
 <ol>
-  <li>Execute the SQL script located in <code><a href="https://github.com/aaraujoco/TECHNICAL-TEST/blob/main/SQLQuery.sql" target="_blank">SQLQuery.sql</a></code></li>
+  <li>Execute the SQL script located in <code><a href="https://github.com/aaraujoco/senior-dotnet-tech-test/tree/main/ConfigFiles/SQLQuery.sql" target="_blank">SQLQuery.sql</a></code></li>
 </ol>
 <p><strong>Note:</strong> Ensure the SQL user has sufficient privileges (<code>db_owner</code>).</p>
 
