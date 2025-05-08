@@ -375,8 +375,9 @@
   "DefaultConnection": "Server=Server=YOU-SERVER;Database=RealEstateDBSecurity;Trusted_Connection=True;TrustServerCertificate=True;"
 }
 </code></pre>
-
+<h3>✅ 4. Database Update with Migrations</h3>
 <h3>✅ 4. Restore dependencies</h3>
+<pre> For PropertyManager.API.Security, you must update the database with the migration already created in the project: <code>Update-Database</code></pre>
 <pre><code>dotnet restore</code></pre>
 <h3>✅ 5. Configure the solution</h3>
 <pre><code>You must instruct the solution to run multiple projects simultaneously PropertyManager.API, PropertyManager.API.Gateway, PropertyManager.API.Security, PropertyManager.API.Trace</code></pre>
@@ -388,8 +389,7 @@
 <h3>🛠 Notes</h3>
 <ul>
   <li>Ensure SQL Server is running.</li>
-  <li>Use Visual Studio 2022 or higher.</li>
-  <li>For PropertyManager.API.Security, you must update the database with the migration already created in the project:</li>
+  <li>Use Visual Studio 2022 or higher.</li> 
 </ul>
-<pre><code> Update-Database</code></pre>
+
 
