@@ -278,7 +278,8 @@
 
 <p>This project adopts a modern, scalable <strong>microservices architecture</strong> designed for real estate management. Each service is independently deployable and responsible for a specific business domain, enabling maintainability, flexibility, and secure operations.</p>
 
-![Architecture Diagram](https://github.com/aaraujoco/senior-dotnet-tech-test/tree/main/ConfigFiles/Architecture.drawio.png)
+![Architecture drawio](https://github.com/user-attachments/assets/290ec2af-ef6a-4b13-b335-58abba2246e7)
+
 
 <h3>🔷 1. API Gateway</h3>
 <ul>
