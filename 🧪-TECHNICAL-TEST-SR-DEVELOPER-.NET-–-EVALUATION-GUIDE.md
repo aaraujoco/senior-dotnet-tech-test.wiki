@@ -352,7 +352,7 @@
 <h2>🚀 Setup Instructions</h2>
 
 <h3>✅ 1. Clone the repository</h3>
-<pre><code>git clone https://github.com/aaraujoco/TECHNICAL-TEST.git</code></pre>
+<pre><code>https://github.com/aaraujoco/senior-dotnet-tech-test.git</code></pre>
 
 
 <h3>✅ 2. Create the database</h3>
